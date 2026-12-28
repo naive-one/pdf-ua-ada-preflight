@@ -40,3 +40,5 @@ Run `node mcp-server.mjs` or register `mcp.json` in any MCP client to expose `in
 ## License
 
 MIT License — see [LICENSE](LICENSE).
+- Quick Reference (Telegraph): https://telegra.ph/ISO-14289-1-PDFUA-1--DOJ-ADA-Title-II-2027-Structural-Preflight-Checklist-12-28
+- Engineering Blog (Mataroa): https://pdfadacompliant.mataroa.blog/blog/binary-pdfua-1-iso-14289-1-remediation-for-doj-ada-title-ii-municipal-pdfs/
