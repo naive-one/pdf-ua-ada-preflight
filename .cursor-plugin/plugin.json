@@ -1,0 +1,6 @@
+{
+  "name": "pdf-ua-ada-preflight",
+  "description": "Local PDF/UA-1 ISO 14289-1 structural tag-tree preflight & DOJ ADA Title II checklist MCP server for PDF ADA Compliant.",
+  "version": "0.1.0",
+  "homepage": "https://pdfadacompliant.com/"
+}

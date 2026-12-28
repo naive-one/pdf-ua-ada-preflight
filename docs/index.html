@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PDF/UA-1 &amp; DOJ ADA Title II Structural Preflight Reference | PDF ADA Compliant</title>
+  <meta name="description" content="Open-source ISO 14289-1 PDF/UA-1 preflight specification, binary structure checklist, and ADA Title II WCAG 2.1 AA municipal remediation resources by PDF ADA Compliant." />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.65; color: #0f172a; background: #f8fafc; }
+    h1, h2 { color: #020617; }
+    a { color: #1d4ed8; }
+    code, pre { background: #e2e8f0; border-radius: 6px; padding: 0.15rem 0.4rem; font-size: 0.92rem; }
+    pre { padding: 1rem; overflow-x: auto; }
+    .box { background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 1.1rem 1.25rem; margin: 1.2rem 0; }
+  </style>
+</head>
+<body>
+  <h1>PDF/UA-1 (ISO 14289-1) &amp; DOJ ADA Title II Preflight Reference</h1>
+  <p>Open-source Go library, Node.js CLI, and stdio MCP toolkit maintained alongside <a href="https://pdfadacompliant.com/">PDF ADA Compliant</a> — an online <code>veraPDF</code> audit and binary PDF/UA-1 auto-remediation platform built for small municipalities, school districts, public libraries, and government agencies.</p>
+
+  <div class="box">
+    <h2>Essential PDF/UA-1 Structural Requirements</h2>
+    <ul>
+      <li><strong>Tagged Structure Tree</strong>: Root <code>/StructTreeRoot</code>, <code>/ParentTree</code>, <code>/MarkInfo &lt;&lt; /Marked true &gt;&gt;</code>, and page content stream <code>BDC/EMC</code> MCIDs.</li>
+      <li><strong>Document Metadata</strong>: BCP-47 <code>/Lang</code>, XMP <code>dc:title</code> + <code>pdfuaid:part=1</code>, and <code>/ViewerPreferences &lt;&lt; /DisplayDocTitle true &gt;&gt;</code>.</li>
+      <li><strong>Tables, Figures &amp; Fonts</strong>: Semantic <code>&lt;Table&gt;</code> / <code>&lt;TH Scope&gt;</code> with <code>/RowSpan</code> &amp; <code>/ColSpan</code>, descriptive <code>&lt;Figure /Alt&gt;</code> text, embedded fonts with <code>/ToUnicode</code> CMaps, and invisible <code>3 Tr</code> OCR text on scanned pages.</li>
+    </ul>
+  </div>
+
+  <h2>Online Audit &amp; Remediation Guides</h2>
+  <ul>
+    <li><a href="https://pdfadacompliant.com/">PDF ADA Compliant — Main Audit &amp; Remediation Workbench</a></li>
+    <li><a href="https://pdfadacompliant.com/pdf-accessibility-checker">Free Online veraPDF PDF Accessibility Checker</a> (no account required)</li>
+    <li><a href="https://pdfadacompliant.com/make-pdf-ada-compliant">How to Make a PDF ADA Compliant (PDF/UA-1 Workflow)</a></li>
+    <li><a href="https://pdfadacompliant.com/ada-title-ii-pdf-compliance-2027">DOJ ADA Title II 2027 Municipal PDF Compliance Guide &amp; Checklist</a></li>
+    <li><a href="https://pdfadacompliant.com/pricing">One-Time Municipal Page Packs (Zero Subscriptions)</a></li>
+  </ul>
+
+  <h2>Quick CLI Usage</h2>
+  <pre><code>node cli.mjs inspect ./council-agenda.pdf
+node cli.mjs deadline 28000</code></pre>
+  <p>Source code: <a href="https://github.com/naive-one/pdf-ua-ada-preflight">github.com/naive-one/pdf-ua-ada-preflight</a>.</p>
+</body>
+</html>

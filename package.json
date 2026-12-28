@@ -1,0 +1,11 @@
+{
+  "name": "pdf-ua-ada-preflight",
+  "version": "0.1.0",
+  "description": "Zero-dependency ISO 14289-1 (PDF/UA-1) structural preflight CLI, Go library, and MCP server for ADA Title II PDF accessibility compliance.",
+  "type": "module",
+  "bin": {
+    "pdf-ua-preflight": "./cli.mjs"
+  },
+  "homepage": "https://pdfadacompliant.com/",
+  "license": "MIT"
+}
