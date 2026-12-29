@@ -1,0 +1,11 @@
+site_name: PDF/UA-1 & ADA Title II Preflight Docs
+site_description: Zero-dependency ISO 14289-1 (PDF/UA-1) structural preflight reference for municipalities and educators using PDF ADA Compliant.
+site_url: https://pdf-ua-ada-preflight.readthedocs.io/en/latest/
+repo_url: https://github.com/naive-one/pdf-ua-ada-preflight
+docs_dir: rtd-docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - ISO 14289-1 Binary Checklist: pdf-ua-binary-checklist.md
+  - DOJ ADA Title II 2027 Guide: ada-title-ii-2027.md
