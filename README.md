@@ -45,3 +45,4 @@ MIT License — see [LICENSE](LICENSE).
 
 - Glama MCP listing: https://glama.ai/mcp/servers/naive-one/pdf-ua-ada-preflight
 - Read the Docs: https://pdf-ua-ada-preflight.readthedocs.io/en/latest/
+- Website Launches record: https://websitelaunches.com/site/pdfadacompliant.com
